@@ -54,8 +54,8 @@ The first production-ready release of BeastNPU - run powerful local LLMs on Inte
 ## Support
 
 For issues, questions, or feature requests:
-- 🐛 [Report a Bug](https://github.com/yourusername/BeastNPU/issues)
-- 💡 [Request a Feature](https://github.com/yourusername/BeastNPU/discussions)
+- 🐛 [Report a Bug](https://github.com/harishrajoria/BeastNPU/issues)
+- 💡 [Request a Feature](https://github.com/harishrajoria/BeastNPU/discussions)
 - 📖 [Read Documentation](README.md)
 
 ---

@@ -10,7 +10,7 @@
 ║  - Automatic web search integration                         ║
 ║  - OpenAI API compatible                                    ║
 ║                                                              ║
-║  GitHub: https://github.com/yourusername/BeastNPU          ║
+║  GitHub: https://github.com/harishrajoria/BeastNPU       ║
 ║  License: MIT                                               ║
 ║                                                              ║
 ╚══════════════════════════════════════════════════════════════╝

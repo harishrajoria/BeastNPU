@@ -334,7 +334,7 @@ See [LICENSE](LICENSE) for details.
 
 ```bash
 # Download BeastNPU
-git clone https://github.com/yourusername/BeastNPU
+git clone https://github.com/harishrajoria/BeastNPU
 cd BeastNPU
 
 # Start the server

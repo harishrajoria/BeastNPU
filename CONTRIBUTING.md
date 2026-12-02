@@ -45,7 +45,7 @@ Documentation improvements are always welcome!
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/BeastNPU
+git clone https://github.com/harishrajoria/BeastNPU
 cd BeastNPU
 
 # No special dependencies - just Python 3.10+
