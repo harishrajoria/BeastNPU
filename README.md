@@ -282,6 +282,19 @@ We welcome contributions! Found a bug? Have an idea? Here's how:
 2. **Suggest features**: Create a discussion or issue
 3. **Submit fixes**: Create a pull request with your changes
 
+See [CONTRIBUTORS.md](CONTRIBUTORS.md) for the list of contributors and acknowledgments.
+
+---
+
+## 👥 Contributors
+
+| Contributor | Role | Contributions |
+|-----------|------|---|
+| **Harish Kumar** | Founder & Lead Developer | Core API, NPU integration, Web search, UI setup |
+| **Community** | Contributors | Feedback, bug reports, feature suggestions |
+
+**Want to be listed here?** Contribute to the project! See [CONTRIBUTORS.md](CONTRIBUTORS.md).
+
 ---
 
 ## 📊 Performance
