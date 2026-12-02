@@ -41,6 +41,13 @@ ov_cache/
 *.onnx
 *.safetensors
 
+# Model folders (too large for GitHub)
+tinyllama-npu-int4/
+phi-2-npu-int4/
+mistral-7b-npu-int4/
+neural-chat-npu-int4/
+openchat-3.5-npu-int4/
+
 # Logs
 logs/
 *.log

@@ -23,7 +23,7 @@
 🔗 **OpenAI Compatible** - Use any OpenAI client library or UI without modification.  
 🌐 **Internet Ready** - Automatic web search (Wikipedia, DuckDuckGo) for real-time info.  
 🎨 **Beautiful UI** - Works with Odysseus Chat, OpenUI, and any OpenAI-compatible interface.  
-📦 **Zero Setup** - Pre-installed TinyLlama model, ready to chat in 30 seconds.  
+📦 **Zero Setup** - Just download and run! Model auto-downloads on first use.  
 🔒 **Private & Secure** - 100% local inference, no data leaves your computer.
 
 ---
@@ -34,7 +34,15 @@
 
 ```bash
 # Clone or download BeastNPU
+git clone https://github.com/harishrajoria/BeastNPU
 cd BeastNPU
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Download first model (auto-downloads on first run)
+python model_manager.py
+# Choose option [2] to download TinyLlama model
 
 # Start the API server
 python npu_api_server.py
@@ -82,7 +90,7 @@ Start Chatting! 🎉
 
 ✅ **CPU**: Intel Core Ultra processor (Meteor Lake or newer)  
 ✅ **RAM**: 4 GB minimum (8 GB recommended)  
-✅ **Storage**: 2 GB free for pre-installed model  
+✅ **Storage**: 2 GB free for model downloads  
 ✅ **Python**: 3.10 or higher  
 ✅ **OS**: Windows 10/11  
 
@@ -95,10 +103,11 @@ Start Chatting! 🎉
 ```
 BeastNPU/
 ├── npu_api_server.py           # OpenAI-compatible API server
-├── model_manager.py             # Model management CLI
+├── model_manager.py             # Download & manage models
 ├── web_search_module.py         # Internet search integration
 ├── run_npu_genai.py            # Terminal chat interface
-├── tinyllama-npu-int4/         # Pre-installed 1.1B model (0.6 GB)
+└── START.bat                    # Windows launcher with menu
+├── tinyllama-npu-int4/         # Model files (auto-downloaded on first run)
 ├── README.md                   # This file
 ├── SETUP_GUIDE.md              # Complete setup guide
 ├── API_USAGE.md                # API documentation
@@ -131,7 +140,7 @@ curl -X POST http://127.0.0.1:5000/v1/internet \
 
 | Model | Size | Speed | Quality | Download |
 |-------|------|-------|---------|----------|
-| **TinyLlama 1.1B** ⭐ | 0.6 GB | 2-5s | Good | Pre-installed |
+| **TinyLlama 1.1B** ⭐ | 0.6 GB | 2-5s | Good | Auto-downloads |
 | **Phi-2 2.7B** | 1.6 GB | 3-7s | Better | `python model_manager.py download phi-2` |
 | **Mistral 7B** | 4.2 GB | 5-10s | Best | `python model_manager.py download mistral-7b` |
 | **Neural-Chat 7B** | 4 GB | 5-10s | Intel Optimized | `python model_manager.py download neural-chat` |
